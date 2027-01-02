@@ -1,6 +1,6 @@
 # xml select
 
-> Выбирать из XML-документов с помощью XPATH.
+> Выбирать данные из XML-документов с помощью выражений XPATH.
 > Подсказка: используйте `xml elements` для отображения XPATH XML-документа.
 > Больше информации: <https://xmlstar.sourceforge.net/doc/UG/xmlstarlet-ug.html#idm47077139652416>.
 
